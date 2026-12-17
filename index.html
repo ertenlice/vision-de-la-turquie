@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>Quelle est ta vision de la Turquie ?</title>
+<style>
+:root{--bg:#0b1220;--panel:#131e30;--panel2:#1a2940;--text:#f4f6fb;--muted:#a9b5c8;--accent:#e34b55;--line:#2a3a52;--gold:#e4bd72}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#26364e 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(900px,100%);margin:auto;padding:24px 18px 56px}.top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.85rem;gap:12px}
+.flag{font-size:1.6rem}.hero{padding:42px 0 28px}.eyebrow{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2rem,7vw,4.2rem);line-height:1.03;letter-spacing:-.04em;margin:12px 0}
+.lead{color:var(--muted);max-width:650px;font-size:1.05rem}.panel{background:linear-gradient(145deg,#17253a,#111b2b);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 20px 60px #0003}
+button,.choice{font:inherit;cursor:pointer}.primary{background:var(--accent);color:white;border:0;border-radius:12px;padding:14px 20px;font-weight:750}.secondary{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 17px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.note{font-size:.86rem;color:var(--muted);margin-top:16px}
+.progress-head{display:flex;justify-content:space-between;color:var(--muted);font-size:.86rem;margin-bottom:9px}.track{height:7px;background:#26364b;border-radius:10px;overflow:hidden}.bar{height:100%;width:0;background:var(--accent);transition:width .2s}
+.section{color:var(--gold);font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin:26px 0 10px}
+h2{font-size:clamp(1.3rem,4vw,2rem);line-height:1.25;margin:0 0 22px}
+.choices{display:grid;gap:10px}.choice{width:100%;text-align:left;background:#17263a;border:1px solid #30435d;border-radius:13px;color:var(--text);padding:14px 16px;display:flex;align-items:center;gap:12px;transition:.15s}
+.choice:hover{border-color:#7188a8;background:#1c2e46}.choice.selected{border-color:var(--gold);background:#3a3428}.dot{width:18px;height:18px;border:1.5px solid #8291a7;border-radius:50%;flex:none}.selected .dot{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 4px #3a3428}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.scale .choice{display:block;text-align:center;padding:13px 5px}.scale .dot{display:none}.scale small{display:block;color:var(--muted);font-size:.72rem;margin-top:4px}
+.range-wrap{margin:26px 0}.range-wrap input{width:100%;accent-color:var(--accent)}.range-labels{display:flex;justify-content:space-between;color:var(--muted);font-size:.8rem}
+.result-title{font-size:clamp(1.7rem,5vw,2.7rem);line-height:1.12;margin:10px 0}.tag{display:inline-block;border:1px solid #6c5a36;color:var(--gold);border-radius:99px;padding:5px 10px;font-size:.78rem}
+.axis{margin:16px 0}.axisrow{display:flex;justify-content:space-between;font-size:.9rem;gap:12px}.axistrack{height:8px;background:#26364b;border-radius:10px;overflow:hidden;margin-top:7px}.axisfill{height:100%;background:linear-gradient(90deg,#e34b55,#e4bd72)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}.mini{background:#17263a;border:1px solid var(--line);border-radius:14px;padding:14px}.mini b{display:block;font-size:1.5rem}.muted{color:var(--muted)}.hidden{display:none!important}
+footer{color:var(--muted);font-size:.78rem;text-align:center;margin-top:28px}
+@media(max-width:540px){main{padding:16px 13px 38px}.hero{padding:32px 0 22px}.panel{border-radius:18px}.scale{gap:5px}.scale .choice{font-size:.85rem;padding:12px 2px}.grid{grid-template-columns:1fr}.actions button{flex:1}}
+</style></head>
+<body><main>
+<div class="top"><span class="flag">🇹🇷 <b>Türkiye'nin Geleceği</b></span><span>Questionnaire citoyen · 50 questions</span></div>
+<section id="intro" class="hero">
+<div class="eyebrow">Histoire · Société · Institutions · Avenir</div>
+<h1>Quelle est ta vision<br>de la Turquie ?</h1>
+<p class="lead">Un questionnaire de 50 questions pour explorer tes préférences concernant l’État, la République, les identités, l’économie et la place de la Turquie dans le monde.</p>
+<div class="panel">
+<h2>Avant de commencer</h2>
+<p>Réponds selon tes convictions personnelles. Il n’y a pas de bonne ou de mauvaise réponse. Le résultat présente des tendances et des proximités, pas une identité politique définitive.</p>
+<ul class="muted"><li>50 affirmations, réparties en 8 thèmes.</li><li>Environ 8 à 12 minutes.</li><li>Une question distincte sur ton attachement à l’existence de l’État turc.</li><li>Résultat calculé dans ton navigateur, sans compte ni transmission de réponses.</li></ul>
+<div class="actions"><button class="primary" id="start">Commencer le test <span aria-hidden="true">→</span></button></div>
+<p class="note">Échelle de réponse : pas du tout d’accord, plutôt pas d’accord, neutre, plutôt d’accord, tout à fait d’accord.</p>
+</div></section>
+<section id="quiz" class="hidden">
+<div class="progress-head"><span id="counter">Question 1 / 50</span><span id="percent">2 %</span></div><div class="track"><div class="bar" id="bar"></div></div>
+<div class="panel" style="margin-top:22px">
+<div class="section" id="section"></div><h2 id="question"></h2>
+<div class="choices" id="choices"></div>
+<div class="actions"><button class="secondary" id="prev">← Précédent</button><button class="primary" id="next" disabled>Suivant →</button></div>
+</div></section>
+<section id="attachment" class="hidden">
+<div class="progress-head"><span>Question complémentaire</span><span>50 / 50 terminées</span></div><div class="track"><div class="bar" style="width:100%"></div></div>
+<div class="panel" style="margin-top:22px">
+<div class="section">Attachement à l’État</div><h2>À quel point es-tu attaché à l’existence de l’État turc en tant qu’entité politique et territoriale ?</h2>
+<p class="muted">Cette question est indépendante des autres réponses. Tu peux souhaiter une transformation profonde des institutions tout en étant attaché à l’existence du pays, ou l’inverse.</p>
+<div class="range-wrap"><div style="font-size:2.5rem;font-weight:800;text-align:center" id="attachValue">5/10</div><input id="attachmentRange" type="range" min="0" max="10" value="5"><div class="range-labels"><span>0 · Pas du tout</span><span>10 · Très attaché</span></div></div>
+<div class="actions"><button class="secondary" id="backToLast">← Retour</button><button class="primary" id="showResult">Voir mon résultat →</button></div>
+</div></section>
+<section id="result" class="hidden">
+<div class="eyebrow">Ton bilan politique</div><div class="panel" style="margin-top:15px">
+<span class="tag">Profil indicatif</span><h2 class="result-title" id="profile"></h2><p class="lead" id="summary"></p>
+<div class="grid"><div class="mini"><span class="muted">Attachement à l’État turc</span><b id="attachResult">—</b><span class="muted">sur 10</span></div><div class="mini"><span class="muted">Réponses complétées</span><b>50 / 50</b><span class="muted">questions</span></div></div>
+<h2 style="margin-top:30px">Tes grandes dimensions</h2><div id="axes"></div>
+<h2 style="margin-top:30px">Comment lire ce résultat ?</h2><p class="muted" id="interpretation"></p>
+<p class="note">Ce questionnaire est un outil d’exploration personnelle, non un instrument scientifique validé. Les profils peuvent se combiner et les scores ne mesurent ni la valeur ni la cohérence d’une personne.</p>
+<div class="actions"><button class="primary" id="print">Imprimer / Enregistrer en PDF</button><button class="secondary" id="restart">Recommencer</button></div>
+</div></section>
+<footer>Türkiye'nin Geleceği · Questionnaire non partisan · Les réponses restent sur cet appareil.</footer>
+</main>
+<script>
